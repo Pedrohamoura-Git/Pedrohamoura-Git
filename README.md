@@ -111,6 +111,15 @@
   </br>
 
   <p align="center">
+    <a href="https://claude.ai/" target="_blank" rel="noreferrer">
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=claude&theme=dark" alt="Claude" />
+    </a>
+    <a href="https://gemini.google.com/" target="_blank" rel="noreferrer">
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=gemini&theme=dark" alt="Gemini" />
+    </a>
+    <a href="https://chatgpt.com/" target="_blank" rel="noreferrer">
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt&theme=dark" alt="ChatGPT" />
+    </a>
     <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
         <img src="https://skillicons.dev/icons?i=html&perline=13" />
     </a>
