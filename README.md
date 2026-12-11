@@ -74,7 +74,7 @@
       <td align="center"><strong>+68%</strong><br /><sub>vs. Career Dev Median*</sub></td>
       <td align="center"><strong>+135%</strong><br /><sub>Peak Year vs. Median*</sub></td>
       <td align="center"><strong>920+</strong><br /><sub>Active Coding Days</sub></td>
-      <td align="center"><strong>71%</strong><br /><sub>Private / Production</sub></td>
+      <td align="center"><strong>54%</strong><br /><sub>Private / Production</sub></td>
     </tr>
   </table>
 
@@ -88,7 +88,7 @@
       🔥 | <strong>5 consecutive years</strong> delivering <strong>+37% to +135%</strong> above the industry median.
     </li>
     <li>
-      🏢 | <strong>71% of my work</strong> lives in private production repos across <strong>50+ repositories &amp; 4 organizations</strong>.
+      🏢 | <strong>54% of my work</strong> lives in private production repos across <strong>50+ repositories &amp; 0 organizations</strong>.
     </li>
     <li>
       🛠️ | End-to-end full-stack delivery: TypeScript, Vue/Nuxt, React/Next.js, Node.js, AWS &amp; GCP.
