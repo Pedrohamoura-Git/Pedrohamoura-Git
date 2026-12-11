@@ -80,14 +80,25 @@
   </br>
 
   <ul>
-    <li><strong>Consistently above industry median:</strong> Averaging <strong>~1,120 contributions/year</strong> over 6 years (<strong>+66% above</strong> the ~673/yr career developer median*), with <strong>5 consecutive years</strong> ranging from <strong>+37% to +135% above median</strong>.</li>
-    <li><strong>Production-tested delivery:</strong> 71% of my GitHub activity lives in private client and organization repositories across <strong>50+ repos &amp; 4 organizations</strong> (TypeScript, Vue/Nuxt, React/Next.js, Node.js).</li>
-    <li><strong>End-to-end builder:</strong> Experience spanning commercial full-stack platforms, APIs, cloud deployments (AWS/GCP), and independent engineering projects like <a href="https://github.com/Vulpy-Labs/slash-out" target="_blank">Slash Out</a>.</li>
+    <li>
+      📈 | Averaging <strong>~1,120 contributions/year</strong> over 6 years — <strong>+66% above</strong> the career developer median*.
+    </li>
+    <li>
+      🔥 | <strong>5 consecutive years</strong> delivering <strong>+37% to +135%</strong> above the industry median.
+    </li>
+    <li>
+      🏢 | <strong>71% of my work</strong> lives in private production repos across <strong>50+ repositories &amp; 4 organizations</strong>.
+    </li>
+    <li>
+      🛠️ | End-to-end full-stack delivery: TypeScript, Vue/Nuxt, React/Next.js, Node.js, AWS &amp; GCP.
+    </li>
   </ul>
+
+  </br>
 
   <p align="center">
     <sub>
-      *Disclaimer: Metrics include private &amp; organization GitHub contributions (Dec 2020 – Dec 2026). Percentage comparisons are benchmarked against the career developer median (~673 commits/yr) from <a href="https://www.gitclear.com/research_studies/git_commit_count_percentiles_annual_days_active_from_largest_data_set" target="_blank">GitClear's 878,592 developer-year study</a>. GitHub contribution counts include commits, PRs, and reviews, and activity volume is presented as one indicator alongside code quality and product impact.
+      *Includes private &amp; org GitHub contributions (Dec 2020 – Dec 2026). Benchmarked against the ~673/yr career developer median from <a href="https://www.gitclear.com/research_studies/git_commit_count_percentiles_annual_days_active_from_largest_data_set" target="_blank">GitClear's 878k dev-year study</a>.
     </sub>
   </p>
 </div>
