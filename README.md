@@ -40,6 +40,28 @@
 
 </br>
 
+<div>
+  <h2>:trophy: | GitHub Statistics</h2>
+
+  </br>
+
+  <p align="center"> 
+    <img 
+      src="https://komarev.com/ghpvc/?username=pedrohamoura-git&label=Profile%20views&color=FD418D&style=flat" 
+      alt="profile visites" 
+    /> 
+  </p>
+  
+  <p align="center">
+    <img
+      src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Pedrohamoura-git&theme=radical&margin-w=15&margin-h=15&row=2&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A"
+      alt="Pedro Moura's trophies"
+    />
+  </p>
+</div>
+
+</br>
+
 <div id="engineering-track-record">
   <h2>:bar_chart: | Engineering Track Record</h2>
 
@@ -150,35 +172,13 @@
 
 </br>
 
-<div>
-  <h2>:trophy: | GitHub Statistics</h2>
+<hr />
 
-  </br>
+</br>
 
-  <p align="center"> 
-    <img 
-      src="https://komarev.com/ghpvc/?username=pedrohamoura-git&label=Profile%20views&color=FD418D&style=flat" 
-      alt="profile visites" 
-    /> 
-  </p>
-  
-  <p align="center">
-    <img
-      src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Pedrohamoura-git&theme=radical&margin-w=15&margin-h=15&row=2&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A"
-      alt="Pedro Moura's trophies"
-    />
-  </p>
-  
-  </br>
-
-  <hr />
-
-  </br>
-
-  <p align="center">
+<p align="center">
     <img
       src="game.gif"
       alt="Space Ship Gif"
     />
   </p>
-</div>
