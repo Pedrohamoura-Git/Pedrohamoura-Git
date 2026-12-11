@@ -40,6 +40,38 @@
 
 </br>
 
+<div id="engineering-track-record">
+  <h2>:bar_chart: | Engineering Track Record</h2>
+
+  </br>
+
+  <table align="center">
+    <tr>
+      <td align="center"><strong>6,700+</strong><br /><sub>GitHub Contributions</sub></td>
+      <td align="center"><strong>+66%</strong><br /><sub>vs. Career Dev Median*</sub></td>
+      <td align="center"><strong>+135%</strong><br /><sub>Peak Year vs. Median*</sub></td>
+      <td align="center"><strong>920+</strong><br /><sub>Active Coding Days</sub></td>
+      <td align="center"><strong>71%</strong><br /><sub>Private / Production</sub></td>
+    </tr>
+  </table>
+
+  </br>
+
+  <ul>
+    <li><strong>Consistently above industry median:</strong> Averaging <strong>~1,120 contributions/year</strong> over 6 years (<strong>+66% above</strong> the ~673/yr career developer median*), with <strong>5 consecutive years</strong> ranging from <strong>+37% to +135% above median</strong>.</li>
+    <li><strong>Production-tested delivery:</strong> 71% of my GitHub activity lives in private client and organization repositories across <strong>50+ repos &amp; 4 organizations</strong> (TypeScript, Vue/Nuxt, React/Next.js, Node.js).</li>
+    <li><strong>End-to-end builder:</strong> Experience spanning commercial full-stack platforms, APIs, cloud deployments (AWS/GCP), and independent engineering projects like <a href="https://github.com/Vulpy-Labs/slash-out" target="_blank">Slash Out</a>.</li>
+  </ul>
+
+  <p align="center">
+    <sub>
+      *Disclaimer: Metrics include private &amp; organization GitHub contributions (Dec 2020 – Dec 2026). Percentage comparisons are benchmarked against the career developer median (~673 commits/yr) from <a href="https://www.gitclear.com/research_studies/git_commit_count_percentiles_annual_days_active_from_largest_data_set" target="_blank">GitClear's 878,592 developer-year study</a>. GitHub contribution counts include commits, PRs, and reviews, and activity volume is presented as one indicator alongside code quality and product impact.
+    </sub>
+  </p>
+</div>
+
+</br>
+
 <div id="language-and-tools">
   <h2>:toolbox: | Languages and Tools</h2>
   
@@ -118,38 +150,6 @@
 
 </br>
 
-<div id="engineering-track-record">
-  <h2>:bar_chart: | Engineering Track Record</h2>
-
-  </br>
-
-  <table align="center">
-    <tr>
-      <td align="center"><strong>6,700+</strong><br /><sub>GitHub Contributions</sub></td>
-      <td align="center"><strong>+66%</strong><br /><sub>vs. Career Dev Median*</sub></td>
-      <td align="center"><strong>+135%</strong><br /><sub>Peak Year vs. Median*</sub></td>
-      <td align="center"><strong>920+</strong><br /><sub>Active Coding Days</sub></td>
-      <td align="center"><strong>71%</strong><br /><sub>Private / Production</sub></td>
-    </tr>
-  </table>
-
-  </br>
-
-  <ul>
-    <li><strong>Consistently above industry median:</strong> Averaging <strong>~1,120 contributions/year</strong> over 6 years (<strong>+66% above</strong> the ~673/yr career developer median*), with <strong>5 consecutive years</strong> ranging from <strong>+37% to +135% above median</strong>.</li>
-    <li><strong>Production-tested delivery:</strong> 71% of my GitHub activity lives in private client and organization repositories across <strong>50+ repos &amp; 4 organizations</strong> (TypeScript, Vue/Nuxt, React/Next.js, Node.js).</li>
-    <li><strong>End-to-end builder:</strong> Experience spanning commercial full-stack platforms, APIs, cloud deployments (AWS/GCP), and independent engineering projects like <a href="https://github.com/Vulpy-Labs/slash-out" target="_blank">Slash Out</a>.</li>
-  </ul>
-
-  <p align="center">
-    <sub>
-      *Disclaimer: Metrics include private &amp; organization GitHub contributions (Dec 2020 – Dec 2026). Percentage comparisons are benchmarked against the career developer median (~673 commits/yr) from <a href="https://www.gitclear.com/research_studies/git_commit_count_percentiles_annual_days_active_from_largest_data_set" target="_blank">GitClear's 878,592 developer-year study</a>. GitHub contribution counts include commits, PRs, and reviews, and activity volume is presented as one indicator alongside code quality and product impact.
-    </sub>
-  </p>
-</div>
-
-</br>
-
 <div>
   <h2>:trophy: | GitHub Statistics</h2>
 
@@ -169,6 +169,10 @@
     />
   </p>
   
+  </br>
+
+  <hr />
+
   </br>
 
   <p align="center">
