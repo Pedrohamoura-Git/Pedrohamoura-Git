@@ -40,12 +40,88 @@
 
 </br>
 
+<div>
+  <h2>:trophy: | GitHub Statistics</h2>
+
+  </br>
+
+  <p align="center"> 
+    <img 
+      src="https://komarev.com/ghpvc/?username=pedrohamoura-git&label=Profile%20views&color=FD418D&style=flat" 
+      alt="profile visites" 
+    /> 
+  </p>
+  
+  <p align="center">
+    <img
+      src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Pedrohamoura-git&theme=radical&margin-w=15&margin-h=15&row=2&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A"
+      alt="Pedro Moura's trophies"
+    />
+  </p>
+</div>
+
+</br>
+
+<!-- METRICS:START -->
+<div id="engineering-track-record">
+  <h2>:bar_chart: | Engineering Track Record</h2>
+
+  </br>
+
+  <table align="center">
+    <tr>
+      <td align="center"><strong>6,700+</strong><br /><sub>GitHub Contributions</sub></td>
+      <td align="center"><strong>+68%</strong><br /><sub>vs. Career Dev Median*</sub></td>
+      <td align="center"><strong>+135%</strong><br /><sub>Peak Year vs. Median*</sub></td>
+      <td align="center"><strong>920+</strong><br /><sub>Active Coding Days</sub></td>
+      <td align="center"><strong>71%</strong><br /><sub>Private / Production</sub></td>
+    </tr>
+  </table>
+
+  </br>
+
+  <ul>
+    <li>
+      📈 | Averaging <strong>~1,130 contributions/year</strong> over 6 years — <strong>+68% above</strong> the career developer median*.
+    </li>
+    <li>
+      🔥 | <strong>5 consecutive years</strong> delivering <strong>+37% to +135%</strong> above the industry median.
+    </li>
+    <li>
+      🏢 | <strong>71% of my work</strong> lives in private production repos across <strong>50+ repositories &amp; 4 organizations</strong>.
+    </li>
+    <li>
+      🛠️ | End-to-end full-stack delivery: TypeScript, Vue/Nuxt, React/Next.js, Node.js, AWS &amp; GCP.
+    </li>
+  </ul>
+
+  </br>
+
+  <p align="center">
+    <sub>
+      *Includes private &amp; org GitHub contributions (Dec 2020 – Dec 2026). Benchmarked against the ~673/yr career developer median from <a href="https://www.gitclear.com/research_studies/git_commit_count_percentiles_annual_days_active_from_largest_data_set" target="_blank">GitClear's 878k dev-year study</a>.
+    </sub>
+  </p>
+</div>
+<!-- METRICS:END -->
+
+</br>
+
 <div id="language-and-tools">
   <h2>:toolbox: | Languages and Tools</h2>
   
   </br>
 
   <p align="center">
+    <a href="https://claude.ai/" target="_blank" rel="noreferrer">
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=claude&theme=dark" alt="Claude" />
+    </a>
+    <a href="https://gemini.google.com/" target="_blank" rel="noreferrer">
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=gemini&theme=dark" alt="Gemini" />
+    </a>
+    <a href="https://chatgpt.com/" target="_blank" rel="noreferrer">
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt&theme=dark" alt="ChatGPT" />
+    </a>
     <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
         <img src="https://skillicons.dev/icons?i=html&perline=13" />
     </a>
@@ -118,31 +194,13 @@
 
 </br>
 
-<div>
-  <h2>:trophy: | GitHub Statistics</h2>
+<hr />
 
-  </br>
+</br>
 
-  <p align="center"> 
-    <img 
-      src="https://komarev.com/ghpvc/?username=pedrohamoura-git&label=Profile%20views&color=FD418D&style=flat" 
-      alt="profile visites" 
-    /> 
-  </p>
-  
-  <p align="center">
-    <img
-      src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Pedrohamoura-git&theme=radical&margin-w=15&margin-h=15&row=2&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A"
-      alt="Pedro Moura's trophies"
-    />
-  </p>
-  
-  </br>
-
-  <p align="center">
+<p align="center">
     <img
       src="game.gif"
       alt="Space Ship Gif"
     />
   </p>
-</div>
