@@ -62,6 +62,7 @@
 
 </br>
 
+<!-- METRICS:START -->
 <div id="engineering-track-record">
   <h2>:bar_chart: | Engineering Track Record</h2>
 
@@ -70,7 +71,7 @@
   <table align="center">
     <tr>
       <td align="center"><strong>6,700+</strong><br /><sub>GitHub Contributions</sub></td>
-      <td align="center"><strong>+66%</strong><br /><sub>vs. Career Dev Median*</sub></td>
+      <td align="center"><strong>+68%</strong><br /><sub>vs. Career Dev Median*</sub></td>
       <td align="center"><strong>+135%</strong><br /><sub>Peak Year vs. Median*</sub></td>
       <td align="center"><strong>920+</strong><br /><sub>Active Coding Days</sub></td>
       <td align="center"><strong>71%</strong><br /><sub>Private / Production</sub></td>
@@ -81,7 +82,7 @@
 
   <ul>
     <li>
-      📈 | Averaging <strong>~1,120 contributions/year</strong> over 6 years — <strong>+66% above</strong> the career developer median*.
+      📈 | Averaging <strong>~1,130 contributions/year</strong> over 6 years — <strong>+68% above</strong> the career developer median*.
     </li>
     <li>
       🔥 | <strong>5 consecutive years</strong> delivering <strong>+37% to +135%</strong> above the industry median.
@@ -102,6 +103,7 @@
     </sub>
   </p>
 </div>
+<!-- METRICS:END -->
 
 </br>
 
