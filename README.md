@@ -73,7 +73,7 @@
       <td align="center"><strong>6,700+</strong><br /><sub>GitHub Contributions</sub></td>
       <td align="center"><strong>+68%</strong><br /><sub>vs. Career Dev Median*</sub></td>
       <td align="center"><strong>+135%</strong><br /><sub>Peak Year vs. Median*</sub></td>
-      <td align="center"><strong>920+</strong><br /><sub>Active Coding Days</sub></td>
+      <td align="center"><strong>930+</strong><br /><sub>Active Coding Days</sub></td>
       <td align="center"><strong>54%</strong><br /><sub>Private / Production</sub></td>
     </tr>
   </table>
